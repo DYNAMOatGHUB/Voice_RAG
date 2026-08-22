@@ -1,0 +1,29 @@
+Metadata-Version: 2.4
+Name: voice-rag
+Version: 0.1.0
+Summary: Voice-enabled RAG system — HH Goa 2026 Open Trials Task 2 (Tamil MS MARCO)
+Requires-Python: >=3.11
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: uvicorn[standard]>=0.30.0
+Requires-Dist: python-multipart>=0.0.9
+Requires-Dist: pydantic-settings>=2.3.0
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: websockets>=13.0
+Requires-Dist: sentence-transformers>=3.1.0
+Requires-Dist: torch>=2.3.0
+Requires-Dist: qdrant-client>=1.11.0
+Requires-Dist: groq>=0.11.0
+Requires-Dist: langgraph>=0.2.0
+Requires-Dist: langchain-core>=0.3.0
+Requires-Dist: datasets>=2.21.0
+Requires-Dist: huggingface-hub>=0.24.0
+Requires-Dist: pandas>=2.2.0
+Requires-Dist: pyarrow>=16.0.0
+Requires-Dist: tqdm>=4.66.0
+Requires-Dist: numpy>=1.26.0
+Requires-Dist: tabulate>=0.9.0
+Requires-Dist: httpx>=0.27.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.3.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.23.0; extra == "dev"
+Requires-Dist: respx>=0.21.0; extra == "dev"

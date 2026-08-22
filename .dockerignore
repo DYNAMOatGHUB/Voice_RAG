@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.git/
+.gitignore
+*.parquet
+eval_data.jsonl
+eval_results.json
+bench_results.csv
+qdrant_storage/
+eval_audio/
+data/tamil_subset.parquet
+node_modules/
+.pytest_cache/
+.mypy_cache/
